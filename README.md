@@ -13,7 +13,8 @@ estudos-dados/
 │   └── 02-projetos-pequenos/
 └── sql/
     ├── 01-select-basico/
-    └── 02-distinct-e-comparacao/
+    ├── 02-distinct-e-comparacao/
+    └── 03-where-e-filtros/
 ```
 
 ## 🐍 Python
@@ -40,7 +41,7 @@ Minhas [anotações de estudo](python/anotacoes.md) (tipos de dados, operadores,
 
 ## 🗃️ SQL
 
-Exercícios feitos em uma base de exemplo de vendas (tabelas `DimProduct`, `DimCustomer` e `FactSales`).
+Exercícios feitos em uma base de exemplo de vendas (tabelas `DimProduct`, `DimCustomer`, `DimStore` e `FactSales`).
 
 | Exercício | O que pratica | O que eu descobri |
 |---|---|---|
@@ -49,9 +50,11 @@ Exercícios feitos em uma base de exemplo de vendas (tabelas `DimProduct`, `DimC
 | 3 | `TOP`, `TOP PERCENT` e `ORDER BY` | Os 100 primeiros clientes e os primeiros 20% da base |
 | 4 | `DISTINCT` | Lista de fornecedores (fabricantes) sem repetição |
 | 5 | Comparação entre `FactSales` e `DimProduct` | 2.516 produtos vendidos contra 2.517 cadastrados: um produto nunca foi vendido |
+| `orderby_desc_asc.sql` | `ORDER BY` com `DESC` e `ASC` | As 100 lojas com mais funcionários, em ordem decrescente |
+| `where_and_or_not.sql` | `WHERE` com `AND`, `OR` e `NOT` | Filtros de produtos por marca e por cor |
+| `where_orderby_as.sql` | `WHERE`, `ORDER BY` e apelidos com `AS` | Produtos a partir de 1000, filtro por marca e por data de nascimento dos clientes |
 
 ## 🚧 Próximos passos
 
 - Descobrir **qual** é o produto que nunca foi vendido (usando `JOIN`)
-- Filtros com `WHERE`
 - Agregações com `GROUP BY`
