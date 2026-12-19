@@ -5,10 +5,6 @@ SISTEMA DE FECHAMENTO DE CAIXA - LANCHONETE
 Este programa calcula o faturamento do dia, a gorjeta
 dos garcons e o controle de caixas de refrigerante.
 
-ATENCAO: este codigo NAO esta pronto.
-Ele tem problemas de varios tipos diferentes.
-Alguns quebram o programa. Outros deixam ele rodar,
-mas com resultado errado ou mal escrito.
 =========================================================
 '''
 
